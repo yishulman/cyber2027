@@ -1,0 +1,14 @@
+THE MUSEUM OPENED A NEW EXHIBITION ABOUT THE HISTORY OF CODES AND CIPHERS WHEN THE LIGHTS WENT OUT THE CHILDREN TOLD STORIES BY
+Caesar: 12
+
+IN THE AFTERNOON THE WIND CHANGED DIRECTION AND THE CLOUDS MOVED TOWARD THE SEA THE COMMITTEE WILL MEET ON THURSDAY TO DISCUSS THE NEW BUDGET FOR THE SCHOOL
+Transposition: 13
+
+שאלות למה-
+1
+השובר נכשל בטקסטים קצרים מכיוון שאין בהם מספיק מידע כדי לזהות בוודאות איזו אפשרות היא הטקסט המקורי. בטקסט קצר יכולים להופיע צירופי אותיות שנראים כמו אנגלית גם אם הם לא חלק ממילים אמיתיות. ככל שהטקסט ארוך יותר, כך קל יותר לזהות את המבנה של השפה ולבחור את הפענוח הנכון.
+2
+כמות המפתחות שווה לכמות העמודות האפשריות וכדי לדאוג שכל ההודעה מוצפנת אז המפתח לא יכול לנהיות 1 או יותר מחצי מהתווים אז-
+K(מספר מפתחות)=(N(מספר תווים)/2)-1
+3
+אם משתמשים גם בקיסר וגם בטרנפוזיציה אחד אחרי השני 
